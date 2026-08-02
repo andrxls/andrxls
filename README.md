@@ -140,13 +140,6 @@ O projeto envolveu pesquisa de usuários, arquitetura da informação, wireframe
 - Gestão de equipe, operações, vendas, marketing e suporte de hardware na **Selamaq**
 - Estratégia de conteúdo e gestão de uma comunidade com mais de 600 mil seguidores
 
-## Estatísticas do GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=andrxls&show_icons=true&locale=pt-br&hide_border=true" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=andrxls&layout=compact&locale=pt-br&hide_border=true" alt="Linguagens mais usadas">
-</p>
-
 ## Contato
 
 - LinkedIn: [linkedin.com/in/andrxls](https://linkedin.com/in/andrxls)
