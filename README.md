@@ -110,29 +110,11 @@ Aplicação web para pesquisa e consulta de informações sobre países e territ
 
 ---
 
-### Sistema Bancário com Bancos de Dados Não Relacionais
+## Outros projetos acadêmicos
 
-Protótipo full stack de sistema bancário com autenticação, gerenciamento de contas, saldos, extratos, chaves PIX e transferências financeiras.
-
-**Tecnologias:** Java, Spring Boot, React.js, MongoDB, Redis e Docker.
-
----
-
-### Sistema Embarcado com ESP32 e ESP-NOW
-
-Sistema distribuído composto por cinco microcontroladores ESP32, utilizando arquitetura Mestre-Escravo e comunicação peer-to-peer para simular movimentos coordenados.
-
-**Tecnologias:** ESP32, ESP32-C6, C, C++, Arduino IDE, ESP-NOW e GPIO.
-
----
-
-### Casa Íris
-
-Proposta de aplicativo de apoio à comunidade LGBTQIA+ em situação de vulnerabilidade, desenvolvida a partir de pesquisa com 133 participantes.
-
-O projeto envolveu pesquisa de usuários, arquitetura da informação, wireframes, protótipo navegável, identidade visual e testes de usabilidade.
-
-**Ferramentas e práticas:** Figma, Quant-UX, UX/UI Design, wireframing, prototipação e testes de usabilidade.
+- Sistema bancário com Java, Spring Boot, React.js, MongoDB e Redis.
+- Sistema embarcado com ESP32 e comunicação ESP-NOW.
+- Casa Íris, projeto de UX/UI com pesquisa de usuários e testes de usabilidade.
 
 ## Experiências que complementam meu perfil
 
