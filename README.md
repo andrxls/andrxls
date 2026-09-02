@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou André Lopes Santos 👋</h1>
 
 <p align="center">
-  Desenvolvedor de Software • Backend & Dados • C# · .NET · Python · SQL
+  Engenheiro de Software • Backend & Dados • C# · .NET · Python · SQL
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ## Sobre mim
 
-Sou estudante de **Ciência da Computação** e formado em **Design Gráfico**, com foco em desenvolvimento de software, backend e dados.
+Sou estudante de **Ciência da Computação** e formado em **Design Gráfico**, com foco em engenharia de software, backend e dados.
 
 Tenho experiência prática com **C#, .NET, Python e SQL**, além de desenvolvimento de APIs REST, bancos de dados relacionais e não relacionais, modelagem e persistência de dados e construção de aplicações web.
 
